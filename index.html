@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Habitly - Build better habits</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <h1 class="logo">
+                <span class="logo-icon">🔥</span> Habitly
+            </h1>
+
+            <p class="today" id="today-date"></p>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- Daily Quote -->
+        <section class="quote-card">
+
+            <h2>💬 Daily Motivation</h2>
+
+            <p id="quote-text">Loading...</p>
+
+            <p id="quote-author"></p>
+
+        </section>
+
+
+        <!-- Summary Stats -->
+        <section class="stats" aria-label="Summary">
+
+            <article class="stat-card">
+
+                <p class="stat-label">Done today</p>
+
+                <p class="stat-value" id="done-today">0/5</p>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <p class="stat-label">Total habits</p>
+
+                <p class="stat-value" id="total-habits">5</p>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <p class="stat-label">Today's progress</p>
+
+                <p class="stat-value" id="progress">0%</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- Add New Habit -->
+        <section class="add-section">
+
+            <h2 class="section-title">Add a new habit ✨</h2>
+
+            <form id="habit-form">
+
+                <input
+                    type="text"
+                    id="habit-input"
+                    placeholder="Enter your new habit..."
+                    maxlength="50"
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="add-btn">
+                    + Add Habit
+                </button>
+
+            </form>
+
+
+            <p class="emoji-label">Choose an emoji:</p>
+
+            <div class="emoji-picker" id="emoji-picker">
+
+                <button type="button" class="emoji-option selected" data-emoji="💧">💧</button>
+
+                <button type="button" class="emoji-option" data-emoji="🏃">🏃</button>
+
+                <button type="button" class="emoji-option" data-emoji="📚">📚</button>
+
+                <button type="button" class="emoji-option" data-emoji="💻">💻</button>
+
+                <button type="button" class="emoji-option" data-emoji="🧘">🧘</button>
+
+                <button type="button" class="emoji-option" data-emoji="🥗">🥗</button>
+
+                <button type="button" class="emoji-option" data-emoji="✍️">✍️</button>
+
+                <button type="button" class="emoji-option" data-emoji="🎯">🎯</button>
+
+            </div>
+
+            <p id="message" class="message" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- Habit Cards -->
+        <section aria-labelledby="habits-title">
+
+            <h2 id="habits-title" class="section-title">
+                Your habits 🌱
+            </h2>
+
+            <!-- JavaScript will create all habit cards here -->
+
+            <div class="habit-grid" id="habit-list">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>
+            Built with the CodGen Frontend Internship |
+            <a href="https://codgen.in">codgen.in</a>
+        </p>
+
+    </footer>
+
+
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
+

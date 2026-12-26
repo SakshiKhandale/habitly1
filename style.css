@@ -1,0 +1,743 @@
+/* ==========================================================
+   Habitly - Week 1 (finished)
+   Colors and spacing live in :root so you can reuse them.
+   ========================================================== */
+
+/* ==========================================================
+   Habitly - Week 2
+   Original Week 1 design + new Week 2 features
+   ========================================================== */
+
+
+/* ---------- Variables ---------- */
+
+:root {
+
+    --navy: #0B1F3A;
+    --teal: #14B8A6;
+    --teal-dark: #0F9488;
+
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+
+    --text: #1E293B;
+    --muted: #64748B;
+
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+
+    --radius: 12px;
+
+    --shadow: 0 2px 12px rgba(11, 31, 58, 0.08);
+
+    --shadow-hover: 0 8px 24px rgba(11, 31, 58, 0.14);
+
+}
+
+
+/* ---------- Reset ---------- */
+
+*,
+*::before,
+*::after {
+
+    box-sizing: border-box;
+
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family: "Inter", system-ui, sans-serif;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    line-height: 1.5;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+main {
+
+    flex: 1;
+
+}
+
+
+.container {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 0 var(--space-2);
+
+}
+
+
+/* ---------- Header ---------- */
+
+.site-header {
+
+    background: var(--navy);
+
+    color: #fff;
+
+    padding: var(--space-3) 0;
+
+    border-bottom: 4px solid var(--teal);
+
+}
+
+
+.header-inner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: var(--space-2);
+
+    flex-wrap: wrap;
+
+}
+
+
+.logo {
+
+    margin: 0;
+
+    font-size: 1.5rem;
+
+    font-weight: 700;
+
+}
+
+
+.today {
+
+    margin: 0;
+
+    color: #CBD5E1;
+
+    font-size: 0.95rem;
+
+}
+
+
+/* ---------- Quote Card ---------- */
+
+.quote-card {
+
+    background: #E0F7F4;
+
+    border-left: 5px solid var(--teal);
+
+    border-radius: var(--radius);
+
+    padding: var(--space-3);
+
+    margin-top: var(--space-4);
+
+    margin-bottom: var(--space-3);
+
+}
+
+
+.quote-card h2 {
+
+    margin-top: 0;
+
+    color: var(--navy);
+
+    font-size: 1.1rem;
+
+}
+
+
+#quote-text {
+
+    color: #334155;
+
+    font-size: 1rem;
+
+    line-height: 1.7;
+
+}
+
+
+#quote-author {
+
+    text-align: right;
+
+    color: var(--muted);
+
+    font-size: 0.85rem;
+
+}
+
+
+/* ---------- Summary Stats ---------- */
+
+.stats {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: var(--space-2);
+
+    margin: var(--space-4) 0;
+
+}
+
+
+.stat-card {
+
+    background: var(--card);
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    padding: var(--space-3);
+
+    border-top: 4px solid var(--teal);
+
+}
+
+
+.stat-label {
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: 0.85rem;
+
+    font-weight: 500;
+
+}
+
+
+.stat-value {
+
+    margin: var(--space-1) 0 0;
+
+    color: var(--navy);
+
+    font-size: 1.75rem;
+
+    font-weight: 700;
+
+}
+
+
+/* ---------- Add Habit Section ---------- */
+
+.add-section {
+
+    background: white;
+
+    padding: var(--space-3);
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    margin-bottom: var(--space-4);
+
+}
+
+
+.add-section .section-title {
+
+    margin-bottom: var(--space-2);
+
+}
+
+
+#habit-form {
+
+    display: flex;
+
+    gap: 12px;
+
+}
+
+
+#habit-input {
+
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 13px;
+
+    border: 1px solid #CBD5E1;
+
+    border-radius: 8px;
+
+    font-family: inherit;
+
+    font-size: 0.95rem;
+
+    outline: none;
+
+}
+
+
+#habit-input:focus {
+
+    border-color: var(--teal);
+
+    box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.12);
+
+}
+
+
+.add-btn {
+
+    background: var(--teal);
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 12px 20px;
+
+    font-family: inherit;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+.add-btn:hover {
+
+    background: var(--teal-dark);
+
+}
+
+
+.emoji-label {
+
+    font-size: 0.85rem;
+
+    color: var(--muted);
+
+    margin-top: 18px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.emoji-picker {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.emoji-option {
+
+    font-size: 1.4rem;
+
+    padding: 8px;
+
+    background: var(--bg);
+
+    border: 1px solid #E2E8F0;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+
+.emoji-option.selected {
+
+    border: 2px solid var(--teal);
+
+    background: #E0F7F4;
+
+}
+
+
+.message {
+
+    min-height: 20px;
+
+    font-size: 0.85rem;
+
+    color: #DC2626;
+
+    margin-bottom: 0;
+
+}
+
+
+/* ---------- Section Heading ---------- */
+
+.section-title {
+
+    margin: 0 0 var(--space-2);
+
+    color: var(--navy);
+
+    font-size: 1.25rem;
+
+}
+
+
+/* ---------- Habit Grid ---------- */
+
+.habit-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: var(--space-3);
+
+    padding-bottom: var(--space-6);
+
+}
+
+
+/* ---------- Habit Card ---------- */
+
+.habit-card {
+
+    background: var(--card);
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    padding: var(--space-3);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: var(--space-1);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+
+.habit-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: var(--shadow-hover);
+
+}
+
+
+.habit-card.completed {
+
+    background: #E0F7F4;
+
+}
+
+
+.habit-emoji {
+
+    font-size: 2rem;
+
+    width: 56px;
+
+    height: 56px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: var(--bg);
+
+    border-radius: var(--radius);
+
+}
+
+
+.habit-name {
+
+    margin: var(--space-1) 0;
+
+    color: var(--navy);
+
+    font-size: 1.05rem;
+
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+.habit-card.completed .habit-name {
+
+    text-decoration: line-through;
+
+    color: var(--muted);
+
+}
+
+
+.habit-streak {
+
+    margin: 0 0 var(--space-1);
+
+    color: var(--muted);
+
+    font-size: 0.9rem;
+
+}
+
+
+/* ---------- Habit Buttons ---------- */
+
+.habit-actions {
+
+    display: flex;
+
+    width: 100%;
+
+    gap: 10px;
+
+    margin-top: auto;
+
+}
+
+
+.btn {
+
+    flex: 1;
+
+    min-height: 44px;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: var(--radius);
+
+    background: var(--teal);
+
+    color: white;
+
+    font: inherit;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+
+}
+
+
+.btn:hover {
+
+    background: var(--teal-dark);
+
+}
+
+
+.btn.done {
+
+    background: #0F766E;
+
+}
+
+
+.delete-btn {
+
+    min-height: 44px;
+
+    padding: 10px 13px;
+
+    border: none;
+
+    border-radius: var(--radius);
+
+    background: #FEE2E2;
+
+    color: #B91C1C;
+
+    font: inherit;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+.delete-btn:hover {
+
+    background: #FECACA;
+
+}
+
+
+button:focus-visible {
+
+    outline: 3px solid var(--navy);
+
+    outline-offset: 2px;
+
+}
+
+
+/* ---------- Empty State ---------- */
+
+.empty-state {
+
+    background: white;
+
+    padding: 40px 15px;
+
+    text-align: center;
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    color: var(--muted);
+
+}
+
+
+.empty-state span {
+
+    font-size: 2.5rem;
+
+}
+
+
+.empty-state h3 {
+
+    color: var(--navy);
+
+}
+
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+
+    background: var(--navy);
+
+    color: #CBD5E1;
+
+    text-align: center;
+
+    padding: var(--space-3) var(--space-2);
+
+    font-size: 0.9rem;
+
+}
+
+
+.site-footer p {
+
+    margin: 0;
+
+}
+
+
+.site-footer a {
+
+    color: var(--teal);
+
+    text-decoration: none;
+
+}
+
+
+.site-footer a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* ---------- Responsive ---------- */
+
+@media (min-width: 768px) {
+
+    .stats {
+
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+    .container {
+
+        padding: 0 var(--space-4);
+
+    }
+
+    .logo {
+
+        font-size: 1.75rem;
+
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    #habit-form {
+
+        flex-direction: column;
+
+    }
+
+    .add-btn {
+
+        min-height: 44px;
+
+    }
+
+    .habit-actions {
+
+        flex-wrap: wrap;
+
+    }
+
+}
